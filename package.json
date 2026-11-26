@@ -1,0 +1,29 @@
+{
+  "name": "sellerpulse-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Unified Amazon & Flipkart Seller Intelligence: AI Review & Listing Analyser, Demand Forecasting & Reorder Planner, and Competitor Price & Sentiment Intelligence",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node server/index.js",
+    "dev:client": "vite",
+    "build": "tsc -b && vite build",
+    "test": "node --test server/tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.7"
+  }
+}
